@@ -1,3 +1,8 @@
+# Unicorn configuration in app
+
+Placement:
+/home/rails/config/
+
     # Set the working application directory
     working_directory "/home/rails"
 
