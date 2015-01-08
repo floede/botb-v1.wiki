@@ -1,3 +1,8 @@
+# Configuration for nginx
+
+Placement:
+/etc/nginx/conf.d/
+
 	upstream app {
 		server unix:/home/rails/tmp/unicorn.botb-v1.sock fail_timeout=0;
 	}
