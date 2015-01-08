@@ -1,3 +1,3 @@
 # Documentation of setups
 
-* [[Digital Ocean|]]
+* [[Digital Ocean|Digital-Ocean]]
